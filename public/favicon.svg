@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NFT GIFT">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5db2ff"/>
+      <stop offset="1" stop-color="#2f8fe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="15" y="26.5" width="34" height="9" rx="2.5"/>
+    <path d="M20 35.5V49h24V35.5M32 26.5V49"/>
+    <path d="M32 26.5c-3-6-6-9-9.5-7.5C19 20.5 20 25.5 26 26.5h6z"/>
+    <path d="M32 26.5c3-6 6-9 9.5-7.5C45 20.5 44 25.5 38 26.5h-6z"/>
+  </g>
+</svg>
