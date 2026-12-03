@@ -8,7 +8,7 @@ const raw = [
     name: "Big Year",
     collection: "Big Years",
     price: 5,
-    img: "/nfts/bigyear.jpg",
+    img: "nfts/bigyear.jpg",
     desc: "Big Year — стартовый лот коллекции Big Years. Предмет из лимитированной серии на TON.",
   },
   {
@@ -16,7 +16,7 @@ const raw = [
     name: "Candy Cane",
     collection: "Candy Canes",
     price: 5,
-    img: "/nfts/candycane.jpg",
+    img: "nfts/candycane.jpg",
     desc: "Леденцовая трость. Создана, чтобы висеть на ёлке и в профиле.",
   },
   {
@@ -24,7 +24,7 @@ const raw = [
     name: "Chill Flame",
     collection: "Chill Flames",
     price: 5,
-    img: "/nfts/chillflame.jpg",
+    img: "nfts/chillflame.jpg",
     desc: "Chill Flame — стартовый лот коллекции Chill Flames. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -32,7 +32,7 @@ const raw = [
     name: "Easter Egg",
     collection: "Easter Eggs",
     price: 5,
-    img: "/nfts/easteregg.jpg",
+    img: "nfts/easteregg.jpg",
     desc: "Пасхальное яйцо с секретом внутри. Вскрывать не обязательно.",
   },
   {
@@ -40,7 +40,7 @@ const raw = [
     name: "Happy Brownie",
     collection: "Happy Brownies",
     price: 5,
-    img: "/nfts/happybrownie.jpg",
+    img: "nfts/happybrownie.jpg",
     desc: "Happy Brownie — стартовый лот коллекции Happy Brownies. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -48,7 +48,7 @@ const raw = [
     name: "Holiday Drink",
     collection: "Holiday Drinks",
     price: 5,
-    img: "/nfts/holidaydrink.jpg",
+    img: "nfts/holidaydrink.jpg",
     desc: "Holiday Drink — стартовый лот коллекции Holiday Drinks. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -56,7 +56,7 @@ const raw = [
     name: "Hypno Lollipop",
     collection: "Hypno Lollipops",
     price: 5,
-    img: "/nfts/hypnolollipop.jpg",
+    img: "nfts/hypnolollipop.jpg",
     desc: "Hypno Lollipop — стартовый лот коллекции Hypno Lollipops. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -64,7 +64,7 @@ const raw = [
     name: "Ice Cream",
     collection: "Ice Creams",
     price: 5,
-    img: "/nfts/icecream.jpg",
+    img: "nfts/icecream.jpg",
     desc: "Ice Cream — стартовый лот коллекции Ice Creams. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -72,7 +72,7 @@ const raw = [
     name: "Instant Ramen",
     collection: "Instant Ramens",
     price: 5,
-    img: "/nfts/instantramen.jpg",
+    img: "nfts/instantramen.jpg",
     desc: "Instant Ramen — стартовый лот коллекции Instant Ramens. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -80,7 +80,7 @@ const raw = [
     name: "Jester Hat",
     collection: "Jester Hats",
     price: 5,
-    img: "/nfts/jesterhat.jpg",
+    img: "nfts/jesterhat.jpg",
     desc: "Jester Hat — стартовый лот коллекции Jester Hats. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -88,7 +88,7 @@ const raw = [
     name: "Lol Pop",
     collection: "Lol Pops",
     price: 5,
-    img: "/nfts/lolpop.jpg",
+    img: "nfts/lolpop.jpg",
     desc: "Lol Pop — стартовый лот коллекции Lol Pops. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -96,7 +96,7 @@ const raw = [
     name: "Lunar Snake",
     collection: "Lunar Snakes",
     price: 5,
-    img: "/nfts/lunarsnake.jpg",
+    img: "nfts/lunarsnake.jpg",
     desc: "Lunar Snake — стартовый лот коллекции Lunar Snakes. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -104,7 +104,7 @@ const raw = [
     name: "Mirage Lamp",
     collection: "Mirage Lamps",
     price: 5,
-    img: "/nfts/miragelamp.jpg",
+    img: "nfts/miragelamp.jpg",
     desc: "Mirage Lamp — стартовый лот коллекции Mirage Lamps. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -112,7 +112,7 @@ const raw = [
     name: "Mood Pack",
     collection: "Mood Packs",
     price: 5,
-    img: "/nfts/moodpack.jpg",
+    img: "nfts/moodpack.jpg",
     desc: "Mood Pack — стартовый лот коллекции Mood Packs. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -120,7 +120,7 @@ const raw = [
     name: "Pet Snake",
     collection: "Pet Snakes",
     price: 5,
-    img: "/nfts/petsnake.jpg",
+    img: "nfts/petsnake.jpg",
     desc: "Pet Snake — стартовый лот коллекции Pet Snakes. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -128,7 +128,7 @@ const raw = [
     name: "Pool Float",
     collection: "Pool Floats",
     price: 5,
-    img: "/nfts/poolfloat.jpg",
+    img: "nfts/poolfloat.jpg",
     desc: "Pool Float — стартовый лот коллекции Pool Floats. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -136,7 +136,7 @@ const raw = [
     name: "Snake Box",
     collection: "Snake Boxes",
     price: 5,
-    img: "/nfts/snakebox.jpg",
+    img: "nfts/snakebox.jpg",
     desc: "Snake Box — стартовый лот коллекции Snake Boxes. Номерной экземпляр с уникальным фоном и символом.",
   },
   {
@@ -144,7 +144,7 @@ const raw = [
     name: "Spiced Wine",
     collection: "Spiced Wines",
     price: 5,
-    img: "/nfts/spicedwine.jpg",
+    img: "nfts/spicedwine.jpg",
     desc: "Пряное вино в коллекционном бокале. Согревает даже цифры.",
   },
   {
@@ -152,7 +152,7 @@ const raw = [
     name: "Star Notepad",
     collection: "Star Notepads",
     price: 5,
-    img: "/nfts/starnotepad.jpg",
+    img: "nfts/starnotepad.jpg",
     desc: "Star Notepad — стартовый лот коллекции Star Notepads. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -160,7 +160,7 @@ const raw = [
     name: "Tama Gadget",
     collection: "Tama Gadgets",
     price: 5,
-    img: "/nfts/tamagadget.jpg",
+    img: "nfts/tamagadget.jpg",
     desc: "Tama Gadget — стартовый лот коллекции Tama Gadgets. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -168,7 +168,7 @@ const raw = [
     name: "Timeless Book",
     collection: "Timeless Books",
     price: 5,
-    img: "/nfts/timelessbook.jpg",
+    img: "nfts/timelessbook.jpg",
     desc: "Timeless Book — стартовый лот коллекции Timeless Books. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -176,7 +176,7 @@ const raw = [
     name: "Vice Cream",
     collection: "Vice Creams",
     price: 5,
-    img: "/nfts/vicecream.jpg",
+    img: "nfts/vicecream.jpg",
     desc: "Vice Cream — стартовый лот коллекции Vice Creams. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -184,7 +184,7 @@ const raw = [
     name: "Whip Cupcake",
     collection: "Whip Cupcakes",
     price: 5,
-    img: "/nfts/whipcupcake.jpg",
+    img: "nfts/whipcupcake.jpg",
     desc: "Whip Cupcake — стартовый лот коллекции Whip Cupcakes. Предмет из лимитированной серии на TON.",
   },
   {
@@ -192,7 +192,7 @@ const raw = [
     name: "Xmas Stocking",
     collection: "Xmas Stockings",
     price: 5,
-    img: "/nfts/xmasstocking.jpg",
+    img: "nfts/xmasstocking.jpg",
     desc: "Xmas Stocking — стартовый лот коллекции Xmas Stockings. Номерной экземпляр с уникальным фоном и символом.",
   },
   {
@@ -200,7 +200,7 @@ const raw = [
     name: "B-Day Candle",
     collection: "B-Day Candles",
     price: 6,
-    img: "/nfts/bdaycandle.jpg",
+    img: "nfts/bdaycandle.jpg",
     desc: "B-Day Candle — стартовый лот коллекции B-Day Candles. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -208,7 +208,7 @@ const raw = [
     name: "Clover Pin",
     collection: "Clover Pins",
     price: 6,
-    img: "/nfts/cloverpin.jpg",
+    img: "nfts/cloverpin.jpg",
     desc: "Clover Pin — стартовый лот коллекции Clover Pins. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -216,7 +216,7 @@ const raw = [
     name: "Cookie Heart",
     collection: "Cookie Hearts",
     price: 6,
-    img: "/nfts/cookieheart.jpg",
+    img: "nfts/cookieheart.jpg",
     desc: "Cookie Heart — стартовый лот коллекции Cookie Hearts. Номерной экземпляр с уникальным фоном и символом.",
   },
   {
@@ -224,7 +224,7 @@ const raw = [
     name: "Fresh Socks",
     collection: "Fresh Socks",
     price: 6,
-    img: "/nfts/freshsocks.jpg",
+    img: "nfts/freshsocks.jpg",
     desc: "Свежие носки — самый недооценённый подарок в Telegram.",
   },
   {
@@ -232,7 +232,7 @@ const raw = [
     name: "Ginger Cookie",
     collection: "Ginger Cookies",
     price: 6,
-    img: "/nfts/gingercookie.jpg",
+    img: "nfts/gingercookie.jpg",
     desc: "Ginger Cookie — стартовый лот коллекции Ginger Cookies. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -240,7 +240,7 @@ const raw = [
     name: "Homemade Cake",
     collection: "Homemade Cakes",
     price: 6,
-    img: "/nfts/homemadecake.jpg",
+    img: "nfts/homemadecake.jpg",
     desc: "Homemade Cake — стартовый лот коллекции Homemade Cakes. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -248,7 +248,7 @@ const raw = [
     name: "Jack-in-the-Box",
     collection: "Jacks-in-the-Box",
     price: 6,
-    img: "/nfts/jackinthebox.jpg",
+    img: "nfts/jackinthebox.jpg",
     desc: "Jack-in-the-Box — стартовый лот коллекции Jacks-in-the-Box. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -256,7 +256,7 @@ const raw = [
     name: "Liberty Figure",
     collection: "Liberty Figures",
     price: 6,
-    img: "/nfts/libertyfigure.jpg",
+    img: "nfts/libertyfigure.jpg",
     desc: "Liberty Figure — стартовый лот коллекции Liberty Figures. Предмет из лимитированной серии на TON.",
   },
   {
@@ -264,7 +264,7 @@ const raw = [
     name: "Money Pot",
     collection: "Money Pots",
     price: 6,
-    img: "/nfts/moneypot.jpg",
+    img: "nfts/moneypot.jpg",
     desc: "Money Pot — стартовый лот коллекции Money Pots. Подарок, который легко узнать с первого взгляда.",
   },
   {
@@ -272,7 +272,7 @@ const raw = [
     name: "Mousse Cake",
     collection: "Mousse Cakes",
     price: 6,
-    img: "/nfts/moussecake.jpg",
+    img: "nfts/moussecake.jpg",
     desc: "Mousse Cake — стартовый лот коллекции Mousse Cakes. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -280,7 +280,7 @@ const raw = [
     name: "Party Sparkler",
     collection: "Party Sparklers",
     price: 6,
-    img: "/nfts/partysparkler.jpg",
+    img: "nfts/partysparkler.jpg",
     desc: "Party Sparkler — стартовый лот коллекции Party Sparklers. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -288,7 +288,7 @@ const raw = [
     name: "Pretty Posy",
     collection: "Pretty Posies",
     price: 6,
-    img: "/nfts/prettyposy.jpg",
+    img: "nfts/prettyposy.jpg",
     desc: "Pretty Posy — стартовый лот коллекции Pretty Posies. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -296,7 +296,7 @@ const raw = [
     name: "Restless Jar",
     collection: "Restless Jars",
     price: 6,
-    img: "/nfts/restlessjar.jpg",
+    img: "nfts/restlessjar.jpg",
     desc: "Restless Jar — стартовый лот коллекции Restless Jars. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -304,7 +304,7 @@ const raw = [
     name: "Snoop Dogg",
     collection: "Snoop Doggs",
     price: 6,
-    img: "/nfts/snoopdogg.jpg",
+    img: "nfts/snoopdogg.jpg",
     desc: "Snoop Dogg — стартовый лот коллекции Snoop Doggs. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -312,7 +312,7 @@ const raw = [
     name: "Spring Basket",
     collection: "Spring Baskets",
     price: 6,
-    img: "/nfts/springbasket.jpg",
+    img: "nfts/springbasket.jpg",
     desc: "Spring Basket — стартовый лот коллекции Spring Baskets. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -320,7 +320,7 @@ const raw = [
     name: "Stellar Rocket",
     collection: "Stellar Rockets",
     price: 6,
-    img: "/nfts/stellarrocket.jpg",
+    img: "nfts/stellarrocket.jpg",
     desc: "Stellar Rocket — стартовый лот коллекции Stellar Rockets. Подарок, который легко узнать с первого взгляда.",
   },
   {
@@ -328,7 +328,7 @@ const raw = [
     name: "Swag Bag",
     collection: "Swag Bags",
     price: 6,
-    img: "/nfts/swagbag.jpg",
+    img: "nfts/swagbag.jpg",
     desc: "Swag Bag — стартовый лот коллекции Swag Bags. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -336,7 +336,7 @@ const raw = [
     name: "Victory Medal",
     collection: "Victory Medals",
     price: 6,
-    img: "/nfts/victorymedal.jpg",
+    img: "nfts/victorymedal.jpg",
     desc: "Victory Medal — стартовый лот коллекции Victory Medals. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -344,7 +344,7 @@ const raw = [
     name: "Winter Wreath",
     collection: "Winter Wreaths",
     price: 6,
-    img: "/nfts/winterwreath.jpg",
+    img: "nfts/winterwreath.jpg",
     desc: "Winter Wreath — стартовый лот коллекции Winter Wreaths. Подарок, который легко узнать с первого взгляда.",
   },
   {
@@ -352,7 +352,7 @@ const raw = [
     name: "Bow Tie",
     collection: "Bow Ties",
     price: 7,
-    img: "/nfts/bowtie.jpg",
+    img: "nfts/bowtie.jpg",
     desc: "Классическая бабочка из коллекции Bow Ties. Маленький, но гордый.",
   },
   {
@@ -360,7 +360,7 @@ const raw = [
     name: "Desk Calendar",
     collection: "Desk Calendars",
     price: 7,
-    img: "/nfts/deskcalendar.jpg",
+    img: "nfts/deskcalendar.jpg",
     desc: "Desk Calendar — стартовый лот коллекции Desk Calendars. Предмет из лимитированной серии на TON.",
   },
   {
@@ -368,7 +368,7 @@ const raw = [
     name: "Eternal Candle",
     collection: "Eternal Candles",
     price: 7,
-    img: "/nfts/eternalcandle.jpg",
+    img: "nfts/eternalcandle.jpg",
     desc: "Eternal Candle — стартовый лот коллекции Eternal Candles. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -376,7 +376,7 @@ const raw = [
     name: "Faith Amulet",
     collection: "Faith Amulets",
     price: 7,
-    img: "/nfts/faithamulet.jpg",
+    img: "nfts/faithamulet.jpg",
     desc: "Faith Amulet — стартовый лот коллекции Faith Amulets. Предмет из лимитированной серии на TON.",
   },
   {
@@ -384,7 +384,7 @@ const raw = [
     name: "Hex Pot",
     collection: "Hex Pots",
     price: 7,
-    img: "/nfts/hexpot.jpg",
+    img: "nfts/hexpot.jpg",
     desc: "Hex Pot — стартовый лот коллекции Hex Pots. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -392,7 +392,7 @@ const raw = [
     name: "Light Sword",
     collection: "Light Swords",
     price: 7,
-    img: "/nfts/lightsword.jpg",
+    img: "nfts/lightsword.jpg",
     desc: "Light Sword — стартовый лот коллекции Light Swords. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -400,7 +400,7 @@ const raw = [
     name: "Lush Bouquet",
     collection: "Lush Bouquets",
     price: 7,
-    img: "/nfts/lushbouquet.jpg",
+    img: "nfts/lushbouquet.jpg",
     desc: "Lush Bouquet — стартовый лот коллекции Lush Bouquets. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -408,7 +408,7 @@ const raw = [
     name: "Moon Pendant",
     collection: "Moon Pendants",
     price: 7,
-    img: "/nfts/moonpendant.jpg",
+    img: "nfts/moonpendant.jpg",
     desc: "Moon Pendant — стартовый лот коллекции Moon Pendants. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -416,7 +416,7 @@ const raw = [
     name: "Santa Hat",
     collection: "Santa Hats",
     price: 7,
-    img: "/nfts/santahat.jpg",
+    img: "nfts/santahat.jpg",
     desc: "Шапка Санты. Носить круглый год не запрещено.",
   },
   {
@@ -424,7 +424,7 @@ const raw = [
     name: "Snow Globe",
     collection: "Snow Globes",
     price: 7,
-    img: "/nfts/snowglobe.jpg",
+    img: "nfts/snowglobe.jpg",
     desc: "Снежный шар: встряхни и загадай следующий апгрейд.",
   },
   {
@@ -432,7 +432,7 @@ const raw = [
     name: "Spy Agaric",
     collection: "Spy Agarics",
     price: 7,
-    img: "/nfts/spyagaric.jpg",
+    img: "nfts/spyagaric.jpg",
     desc: "Spy Agaric — стартовый лот коллекции Spy Agarics. Номерной экземпляр с уникальным фоном и символом.",
   },
   {
@@ -440,7 +440,7 @@ const raw = [
     name: "Input Key",
     collection: "Input Keys",
     price: 8,
-    img: "/nfts/inputkey.jpg",
+    img: "nfts/inputkey.jpg",
     desc: "Input Key — стартовый лот коллекции Input Keys. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -448,7 +448,7 @@ const raw = [
     name: "Jolly Chimp",
     collection: "Jolly Chimps",
     price: 8,
-    img: "/nfts/jollychimp.jpg",
+    img: "nfts/jollychimp.jpg",
     desc: "Jolly Chimp — стартовый лот коллекции Jolly Chimps. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -456,7 +456,7 @@ const raw = [
     name: "Surge Board",
     collection: "Surge Boards",
     price: 8,
-    img: "/nfts/surgeboard.jpg",
+    img: "nfts/surgeboard.jpg",
     desc: "Surge Board — стартовый лот коллекции Surge Boards. Предмет из лимитированной серии на TON.",
   },
   {
@@ -464,7 +464,7 @@ const raw = [
     name: "Bunny Muffin",
     collection: "Bunny Muffins",
     price: 9,
-    img: "/nfts/bunnymuffin.jpg",
+    img: "nfts/bunnymuffin.jpg",
     desc: "Bunny Muffin — стартовый лот коллекции Bunny Muffins. Предмет из лимитированной серии на TON.",
   },
   {
@@ -472,7 +472,7 @@ const raw = [
     name: "Evil Eye",
     collection: "Evil Eyes",
     price: 9,
-    img: "/nfts/evileye.jpg",
+    img: "nfts/evileye.jpg",
     desc: "Evil Eye — стартовый лот коллекции Evil Eyes. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -480,7 +480,7 @@ const raw = [
     name: "Fine Pen",
     collection: "Fine Pens",
     price: 9,
-    img: "/nfts/finepen.jpg",
+    img: "nfts/finepen.jpg",
     desc: "Fine Pen — стартовый лот коллекции Fine Pens. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -488,7 +488,7 @@ const raw = [
     name: "Jelly Bunny",
     collection: "Jelly Bunnies",
     price: 9,
-    img: "/nfts/jellybunny.jpg",
+    img: "nfts/jellybunny.jpg",
     desc: "Jelly Bunny — стартовый лот коллекции Jelly Bunnies. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -496,7 +496,7 @@ const raw = [
     name: "Myth Mask",
     collection: "Myth Masks",
     price: 9,
-    img: "/nfts/mythmask.jpg",
+    img: "nfts/mythmask.jpg",
     desc: "Myth Mask — стартовый лот коллекции Myth Masks. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -504,7 +504,7 @@ const raw = [
     name: "Berry Box",
     collection: "Berry Boxes",
     price: 10,
-    img: "/nfts/berrybox.jpg",
+    img: "nfts/berrybox.jpg",
     desc: "Berry Box — стартовый лот коллекции Berry Boxes. Предмет из лимитированной серии на TON.",
   },
   {
@@ -512,7 +512,7 @@ const raw = [
     name: "Snow Mittens",
     collection: "Snow Mittens",
     price: 10,
-    img: "/nfts/snowmittens.jpg",
+    img: "nfts/snowmittens.jpg",
     desc: "Snow Mittens — стартовый лот коллекции Snow Mittens. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -520,7 +520,7 @@ const raw = [
     name: "Witch Hat",
     collection: "Witch Hats",
     price: 10,
-    img: "/nfts/witchhat.jpg",
+    img: "nfts/witchhat.jpg",
     desc: "Ведьминская шляпа с характером. Подходит к любому настроению.",
   },
   {
@@ -528,7 +528,7 @@ const raw = [
     name: "Hanging Star",
     collection: "Hanging Stars",
     price: 11,
-    img: "/nfts/hangingstar.jpg",
+    img: "nfts/hangingstar.jpg",
     desc: "Hanging Star — стартовый лот коллекции Hanging Stars. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -536,7 +536,7 @@ const raw = [
     name: "Jingle Bell",
     collection: "Jingle Bells",
     price: 11,
-    img: "/nfts/jinglebells.jpg",
+    img: "nfts/jinglebells.jpg",
     desc: "Jingle Bell — стартовый лот коллекции Jingle Bells. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -544,7 +544,7 @@ const raw = [
     name: "Joyful Bundle",
     collection: "Joyful Bundles",
     price: 11,
-    img: "/nfts/joyfulbundle.jpg",
+    img: "nfts/joyfulbundle.jpg",
     desc: "Joyful Bundle — стартовый лот коллекции Joyful Bundles. Номерной экземпляр с уникальным фоном и символом.",
   },
   {
@@ -552,7 +552,7 @@ const raw = [
     name: "Top Hat",
     collection: "Top Hats",
     price: 11,
-    img: "/nfts/tophat.jpg",
+    img: "nfts/tophat.jpg",
     desc: "Цилиндр для тех, кто умеет появляться вовремя.",
   },
   {
@@ -560,7 +560,7 @@ const raw = [
     name: "Love Candle",
     collection: "Love Candles",
     price: 12,
-    img: "/nfts/lovecandle.jpg",
+    img: "nfts/lovecandle.jpg",
     desc: "Свеча, которая горит ровно столько, сколько нужно.",
   },
   {
@@ -568,7 +568,7 @@ const raw = [
     name: "Sakura Flower",
     collection: "Sakura Flowers",
     price: 12,
-    img: "/nfts/sakuraflower.jpg",
+    img: "nfts/sakuraflower.jpg",
     desc: "Сакура, которая не вянет. Редкий случай в цифровом мире.",
   },
   {
@@ -576,7 +576,7 @@ const raw = [
     name: "Sleigh Bell",
     collection: "Sleigh Bells",
     price: 12,
-    img: "/nfts/sleighbell.jpg",
+    img: "nfts/sleighbell.jpg",
     desc: "Sleigh Bell — стартовый лот коллекции Sleigh Bells. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -584,7 +584,7 @@ const raw = [
     name: "Record Player",
     collection: "Record Players",
     price: 13,
-    img: "/nfts/recordplayer.jpg",
+    img: "nfts/recordplayer.jpg",
     desc: "Record Player — стартовый лот коллекции Record Players. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -592,7 +592,7 @@ const raw = [
     name: "Valentine Box",
     collection: "Valentine Boxes",
     price: 13,
-    img: "/nfts/valentinebox.jpg",
+    img: "nfts/valentinebox.jpg",
     desc: "Коробка валентинок. Романтика, оценённая в TON.",
   },
   {
@@ -600,7 +600,7 @@ const raw = [
     name: "Crystal Ball",
     collection: "Crystal Balls",
     price: 14,
-    img: "/nfts/crystalball.jpg",
+    img: "nfts/crystalball.jpg",
     desc: "Хрустальный шар показывает твой следующий апгрейд. Иногда врёт.",
   },
   {
@@ -608,7 +608,7 @@ const raw = [
     name: "Flying Broom",
     collection: "Flying Brooms",
     price: 14,
-    img: "/nfts/flyingbroom.jpg",
+    img: "nfts/flyingbroom.jpg",
     desc: "Flying Broom — стартовый лот коллекции Flying Brooms. Подарок, который легко узнать с первого взгляда.",
   },
   {
@@ -616,7 +616,7 @@ const raw = [
     name: "Lucky Locket",
     collection: "Lucky Lockets",
     price: 14,
-    img: "/nfts/luckylocket.jpg",
+    img: "nfts/luckylocket.jpg",
     desc: "Lucky Locket — стартовый лот коллекции Lucky Lockets. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -624,7 +624,7 @@ const raw = [
     name: "Skull Flower",
     collection: "Skull Flowers",
     price: 14,
-    img: "/nfts/skullflower.jpg",
+    img: "nfts/skullflower.jpg",
     desc: "Цветок, который вырос там, где не должен был.",
   },
   {
@@ -632,7 +632,7 @@ const raw = [
     name: "Love Potion",
     collection: "Love Potions",
     price: 16,
-    img: "/nfts/lovepotion.jpg",
+    img: "nfts/lovepotion.jpg",
     desc: "Love Potion — стартовый лот коллекции Love Potions. Подарок, который легко узнать с первого взгляда.",
   },
   {
@@ -640,7 +640,7 @@ const raw = [
     name: "Trapped Heart",
     collection: "Trapped Hearts",
     price: 18,
-    img: "/nfts/trappedheart.jpg",
+    img: "nfts/trappedheart.jpg",
     desc: "Trapped Heart — стартовый лот коллекции Trapped Hearts. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -648,7 +648,7 @@ const raw = [
     name: "UFC Strike",
     collection: "UFC Strikes",
     price: 18,
-    img: "/nfts/ufcstrike.jpg",
+    img: "nfts/ufcstrike.jpg",
     desc: "UFC Strike — стартовый лот коллекции UFC Strikes. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -656,7 +656,7 @@ const raw = [
     name: "Ionic Dryer",
     collection: "Ionic Dryers",
     price: 19,
-    img: "/nfts/ionicdryer.jpg",
+    img: "nfts/ionicdryer.jpg",
     desc: "Ионная сушилка — техника, которая стала искусством.",
   },
   {
@@ -664,7 +664,7 @@ const raw = [
     name: "Snoop Cigar",
     collection: "Snoop Cigars",
     price: 19,
-    img: "/nfts/snoopcigar.jpg",
+    img: "nfts/snoopcigar.jpg",
     desc: "Snoop Cigar — стартовый лот коллекции Snoop Cigars. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -672,7 +672,7 @@ const raw = [
     name: "Sky Stiletto",
     collection: "Sky Stilettos",
     price: 20,
-    img: "/nfts/skystilettos.jpg",
+    img: "nfts/skystilettos.jpg",
     desc: "Sky Stiletto — средний лот коллекции Sky Stilettos. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -680,7 +680,7 @@ const raw = [
     name: "Mad Pumpkin",
     collection: "Mad Pumpkins",
     price: 21,
-    img: "/nfts/madpumpkin.jpg",
+    img: "nfts/madpumpkin.jpg",
     desc: "Тыква, которая смеётся последней.",
   },
   {
@@ -688,7 +688,7 @@ const raw = [
     name: "Cupid Charm",
     collection: "Cupid Charms",
     price: 25,
-    img: "/nfts/cupidcharm.jpg",
+    img: "nfts/cupidcharm.jpg",
     desc: "Cupid Charm — средний лот коллекции Cupid Charms. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -696,7 +696,7 @@ const raw = [
     name: "Khabib’s Papakha",
     collection: "Khabib’s Papakhas",
     price: 27,
-    img: "/nfts/khabibspapakha.jpg",
+    img: "nfts/khabibspapakha.jpg",
     desc: "Khabib’s Papakha — средний лот коллекции Khabib’s Papakhas. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -704,7 +704,7 @@ const raw = [
     name: "Bling Binky",
     collection: "Bling Binkies",
     price: 29,
-    img: "/nfts/blingbinky.jpg",
+    img: "nfts/blingbinky.jpg",
     desc: "Bling Binky — средний лот коллекции Bling Binkies. Номерной экземпляр с уникальным фоном и символом.",
   },
   {
@@ -712,7 +712,7 @@ const raw = [
     name: "Rare Bird",
     collection: "Rare Birds",
     price: 30,
-    img: "/nfts/rarebird.jpg",
+    img: "nfts/rarebird.jpg",
     desc: "Rare Bird — средний лот коллекции Rare Birds. Предмет из лимитированной серии на TON.",
   },
   {
@@ -720,7 +720,7 @@ const raw = [
     name: "Electric Skull",
     collection: "Electric Skulls",
     price: 35,
-    img: "/nfts/electricskull.jpg",
+    img: "nfts/electricskull.jpg",
     desc: "Electric Skull — средний лот коллекции Electric Skulls. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -728,7 +728,7 @@ const raw = [
     name: "Eternal Rose",
     collection: "Eternal Roses",
     price: 35,
-    img: "/nfts/eternalrose.jpg",
+    img: "nfts/eternalrose.jpg",
     desc: "Eternal Rose — средний лот коллекции Eternal Roses. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -736,7 +736,7 @@ const raw = [
     name: "Diamond Ring",
     collection: "Diamond Rings",
     price: 36,
-    img: "/nfts/diamondring.jpg",
+    img: "nfts/diamondring.jpg",
     desc: "Кольцо с бриллиантом. Почти как настоящее, но в TON.",
   },
   {
@@ -744,7 +744,7 @@ const raw = [
     name: "Toy Bear",
     collection: "Toy Bears",
     price: 36,
-    img: "/nfts/toybear.jpg",
+    img: "nfts/toybear.jpg",
     desc: "Toy Bear — средний лот коллекции Toy Bears. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -752,7 +752,7 @@ const raw = [
     name: "Genie Lamp",
     collection: "Genie Lamps",
     price: 40,
-    img: "/nfts/genielamp.jpg",
+    img: "nfts/genielamp.jpg",
     desc: "Genie Lamp — средний лот коллекции Genie Lamps. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -760,7 +760,7 @@ const raw = [
     name: "Signet Ring",
     collection: "Signet Rings",
     price: 40,
-    img: "/nfts/signetring.jpg",
+    img: "nfts/signetring.jpg",
     desc: "Signet Ring — средний лот коллекции Signet Rings. Подарок, который легко узнать с первого взгляда.",
   },
   {
@@ -768,7 +768,7 @@ const raw = [
     name: "Voodoo Doll",
     collection: "Voodoo Dolls",
     price: 43,
-    img: "/nfts/voodoodoll.jpg",
+    img: "nfts/voodoodoll.jpg",
     desc: "Voodoo Doll — средний лот коллекции Voodoo Dolls. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -776,7 +776,7 @@ const raw = [
     name: "Bonded Ring",
     collection: "Bonded Rings",
     price: 45,
-    img: "/nfts/bondedring.jpg",
+    img: "nfts/bondedring.jpg",
     desc: "Bonded Ring — средний лот коллекции Bonded Rings. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -784,7 +784,7 @@ const raw = [
     name: "Neko Helmet",
     collection: "Neko Helmets",
     price: 45,
-    img: "/nfts/nekohelmet.jpg",
+    img: "nfts/nekohelmet.jpg",
     desc: "Neko Helmet — средний лот коллекции Neko Helmets. Подарок, который легко узнать с первого взгляда.",
   },
   {
@@ -792,7 +792,7 @@ const raw = [
     name: "Vintage Cigar",
     collection: "Vintage Cigars",
     price: 46,
-    img: "/nfts/vintagecigar.jpg",
+    img: "nfts/vintagecigar.jpg",
     desc: "Vintage Cigar — средний лот коллекции Vintage Cigars. Коллекционный лот для витрины профиля и апгрейда.",
   },
   {
@@ -800,7 +800,7 @@ const raw = [
     name: "Sharp Tongue",
     collection: "Sharp Tongues",
     price: 55,
-    img: "/nfts/sharptongue.jpg",
+    img: "nfts/sharptongue.jpg",
     desc: "Sharp Tongue — средний лот коллекции Sharp Tongues. Подарок, который легко узнать с первого взгляда.",
   },
   {
@@ -808,7 +808,7 @@ const raw = [
     name: "Kissed Frog",
     collection: "Kissed Frogs",
     price: 59,
-    img: "/nfts/kissedfrog.jpg",
+    img: "nfts/kissedfrog.jpg",
     desc: "Kissed Frog — средний лот коллекции Kissed Frogs. Номерной экземпляр с уникальным фоном и символом.",
   },
   {
@@ -816,7 +816,7 @@ const raw = [
     name: "Low Rider",
     collection: "Low Riders",
     price: 62,
-    img: "/nfts/lowrider.jpg",
+    img: "nfts/lowrider.jpg",
     desc: "Low Rider — средний лот коллекции Low Riders. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -824,7 +824,7 @@ const raw = [
     name: "Swiss Watch",
     collection: "Swiss Watches",
     price: 65,
-    img: "/nfts/swisswatch.jpg",
+    img: "nfts/swisswatch.jpg",
     desc: "Swiss Watch — средний лот коллекции Swiss Watches. Подарок, который легко узнать с первого взгляда.",
   },
   {
@@ -832,7 +832,7 @@ const raw = [
     name: "Gem Signet",
     collection: "Gem Signets",
     price: 72,
-    img: "/nfts/gemsignet.jpg",
+    img: "nfts/gemsignet.jpg",
     desc: "Gem Signet — средний лот коллекции Gem Signets. Подарок, который легко узнать с первого взгляда.",
   },
   {
@@ -840,7 +840,7 @@ const raw = [
     name: "Magic Potion",
     collection: "Magic Potions",
     price: 75,
-    img: "/nfts/magicpotion.jpg",
+    img: "nfts/magicpotion.jpg",
     desc: "Зелье удачи. Эффект не гарантирован, но выглядит эффектно.",
   },
   {
@@ -848,7 +848,7 @@ const raw = [
     name: "Mini Oscar",
     collection: "Mini Oscars",
     price: 78,
-    img: "/nfts/minioscar.jpg",
+    img: "nfts/minioscar.jpg",
     desc: "Mini Oscar — средний лот коллекции Mini Oscars. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -856,7 +856,7 @@ const raw = [
     name: "Artisan Brick",
     collection: "Artisan Bricks",
     price: 85,
-    img: "/nfts/artisanbrick.jpg",
+    img: "nfts/artisanbrick.jpg",
     desc: "Artisan Brick — средний лот коллекции Artisan Bricks. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -864,7 +864,7 @@ const raw = [
     name: "Ion Gem",
     collection: "Ion Gems",
     price: 85,
-    img: "/nfts/iongem.jpg",
+    img: "nfts/iongem.jpg",
     desc: "Ion Gem — средний лот коллекции Ion Gems. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -872,7 +872,7 @@ const raw = [
     name: "Perfume Bottle",
     collection: "Perfume Bottles",
     price: 86,
-    img: "/nfts/perfumebottle.jpg",
+    img: "nfts/perfumebottle.jpg",
     desc: "Perfume Bottle — средний лот коллекции Perfume Bottles. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -880,7 +880,7 @@ const raw = [
     name: "Westside Sign",
     collection: "Westside Signs",
     price: 128,
-    img: "/nfts/westsidesign.jpg",
+    img: "nfts/westsidesign.jpg",
     desc: "Westside Sign — крупный лот коллекции Westside Signs. Предмет из лимитированной серии на TON.",
   },
   {
@@ -888,7 +888,7 @@ const raw = [
     name: "Hoarse Horse",
     collection: "Hoarse Horses",
     price: 129,
-    img: "/nfts/hoarsehorse.jpg",
+    img: "nfts/hoarsehorse.jpg",
     desc: "Hoarse Horse — крупный лот коллекции Hoarse Horses. Номерной экземпляр с уникальным фоном и символом.",
   },
   {
@@ -896,7 +896,7 @@ const raw = [
     name: "Loot Bag",
     collection: "Loot Bags",
     price: 141,
-    img: "/nfts/lootbag.jpg",
+    img: "nfts/lootbag.jpg",
     desc: "Loot Bag — крупный лот коллекции Loot Bags. Один из предметов ограниченной серии Telegram Gifts.",
   },
   {
@@ -904,7 +904,7 @@ const raw = [
     name: "Astral Shard",
     collection: "Astral Shards",
     price: 147,
-    img: "/nfts/astralshard.jpg",
+    img: "nfts/astralshard.jpg",
     desc: "Astral Shard — крупный лот коллекции Astral Shards. Выглядит дорого даже в чёрно-белой ленте.",
   },
   {
@@ -912,7 +912,7 @@ const raw = [
     name: "Nail Bracelet",
     collection: "Nail Bracelets",
     price: 149,
-    img: "/nfts/nailbracelet.jpg",
+    img: "nfts/nailbracelet.jpg",
     desc: "Nail Bracelet — крупный лот коллекции Nail Bracelets. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -920,7 +920,7 @@ const raw = [
     name: "Mighty Arm",
     collection: "Mighty Arms",
     price: 150,
-    img: "/nfts/mightyarm.jpg",
+    img: "nfts/mightyarm.jpg",
     desc: "Mighty Arm — крупный лот коллекции Mighty Arms. Предмет из лимитированной серии на TON.",
   },
   {
@@ -928,7 +928,7 @@ const raw = [
     name: "Heroic Helmet",
     collection: "Heroic Helmets",
     price: 199,
-    img: "/nfts/heroichelmet.jpg",
+    img: "nfts/heroichelmet.jpg",
     desc: "Heroic Helmet — крупный лот коллекции Heroic Helmets. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -936,7 +936,7 @@ const raw = [
     name: "Durov’s Glasses",
     collection: "Durov’s Glasses",
     price: 229,
-    img: "/nfts/durovsglasses.jpg",
+    img: "nfts/durovsglasses.jpg",
     desc: "Durov’s Glasses — крупный лот коллекции Durov’s Glasses. Номерной экземпляр с уникальным фоном и символом.",
   },
   {
@@ -944,7 +944,7 @@ const raw = [
     name: "Precious Peach",
     collection: "Precious Peaches",
     price: 290,
-    img: "/nfts/preciouspeach.jpg",
+    img: "nfts/preciouspeach.jpg",
     desc: "Precious Peach — крупный лот коллекции Precious Peaches. Хорошая цель для следующего апгрейда.",
   },
   {
@@ -952,7 +952,7 @@ const raw = [
     name: "Scared Cat",
     collection: "Scared Cats",
     price: 299,
-    img: "/nfts/scaredcat.jpg",
+    img: "nfts/scaredcat.jpg",
     desc: "Scared Cat — крупный лот коллекции Scared Cats. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -960,7 +960,7 @@ const raw = [
     name: "Durov’s Cap",
     collection: "Durov’s Caps",
     price: 470,
-    img: "/nfts/durovscap.jpg",
+    img: "nfts/durovscap.jpg",
     desc: "Durov’s Cap — крупный лот коллекции Durov’s Caps. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -968,7 +968,7 @@ const raw = [
     name: "Resistance Dog",
     collection: "Resistance Dogs",
     price: 800,
-    img: "/nfts/resistancedog.jpg",
+    img: "nfts/resistancedog.jpg",
     desc: "Resistance Dog — крупный лот коллекции Resistance Dogs. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -976,7 +976,7 @@ const raw = [
     name: "Heart Locket",
     collection: "Heart Lockets",
     price: 1444,
-    img: "/nfts/heartlocket.jpg",
+    img: "nfts/heartlocket.jpg",
     desc: "Медальон с сердцем — редкость, которую замечают сразу.",
   },
   {
@@ -984,7 +984,7 @@ const raw = [
     name: "Intelligence Cup",
     collection: "Intelligence Cups",
     price: 3099,
-    img: "/nfts/intelligencecup.jpg",
+    img: "nfts/intelligencecup.jpg",
     desc: "Intelligence Cup — топовый лот коллекции Intelligence Cups. Редкий цифровой подарок с собственной историей.",
   },
   {
@@ -992,7 +992,7 @@ const raw = [
     name: "Algorithm Cup",
     collection: "Algorithm Cups",
     price: 3450,
-    img: "/nfts/algorithmcup.jpg",
+    img: "nfts/algorithmcup.jpg",
     desc: "Algorithm Cup — топовый лот коллекции Algorithm Cups. Предмет из лимитированной серии на TON.",
   },
   {
@@ -1000,7 +1000,7 @@ const raw = [
     name: "Plush Pepe",
     collection: "Plush Pepes",
     price: 7000,
-    img: "/nfts/plushpepe.jpg",
+    img: "nfts/plushpepe.jpg",
     desc: "Тот самый Plush Pepe. Вершина коллекции и цель любого апгрейда.",
   },
 ];

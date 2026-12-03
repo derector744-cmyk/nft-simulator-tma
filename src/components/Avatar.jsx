@@ -1,4 +1,4 @@
-export function Avatar({ size = 112, online = true, src = "/img/avatar.png" }) {
+export function Avatar({ size = 112, online = true, src = "img/avatar.png" }) {
   return (
     <div className="avatar" style={{ "--avatar-size": `${size}px` }}>
       <span className="avatar-halo" aria-hidden="true" />
